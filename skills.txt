@@ -1,0 +1,50 @@
+python
+java
+javascript
+typescript
+c++
+c#
+sql
+mysql
+postgresql
+mongodb
+pandas
+numpy
+scikit-learn
+tensorflow
+pytorch
+keras
+machine learning
+deep learning
+nlp
+computer vision
+data analysis
+data visualization
+tableau
+power bi
+excel
+docker
+kubernetes
+git
+github
+aws
+azure
+gcp
+linux
+flask
+fastapi
+django
+react
+node.js
+html
+css
+rest api
+spark
+hadoop
+airflow
+statistics
+transformers
+llm
+opencv
+matplotlib
+etl
