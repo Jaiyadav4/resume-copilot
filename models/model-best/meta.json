@@ -1,0 +1,52 @@
+{
+  "lang":"en",
+  "name":"pipeline",
+  "version":"0.0.0",
+  "spacy_version":">=3.8.18,<3.9.0",
+  "description":"",
+  "author":"",
+  "email":"",
+  "url":"",
+  "license":"",
+  "spacy_git_version":"4331199",
+  "vectors":{
+    "width":0,
+    "vectors":0,
+    "keys":0,
+    "name":null,
+    "mode":"default"
+  },
+  "labels":{
+    "tok2vec":[
+
+    ],
+    "ner":[
+      "SKILL"
+    ]
+  },
+  "pipeline":[
+    "tok2vec",
+    "ner"
+  ],
+  "components":[
+    "tok2vec",
+    "ner"
+  ],
+  "disabled":[
+
+  ],
+  "performance":{
+    "ents_f":0.0058804312,
+    "ents_p":0.0074750831,
+    "ents_r":0.0048465267,
+    "ents_per_type":{
+      "SKILL":{
+        "p":0.0074750831,
+        "r":0.0048465267,
+        "f":0.0058804312
+      }
+    },
+    "tok2vec_loss":0.0,
+    "ner_loss":140.333190918
+  }
+}
