@@ -18,7 +18,8 @@ for ch in pd.read_csv("data/raw/jobs.csv", usecols=[TITLE_COL, JD_COL], chunksiz
     parts.append(ch[ch[TITLE_COL].str.contains(PATTERN, case=False, na=False)])
 jobs = pd.concat(parts)
 
-res = res.dropna(subset=[RES_COL]).sample(500, random_state=42)
+res = res[res["Category"].isin(["INFORMATION-TECHNOLOGY", "ENGINEERING"])]
+res = res.dropna(subset=[RES_COL]).sample(min(500, len(res)), random_state=42)
 jobs = jobs.sample(min(2000, len(jobs)), random_state=42)
 
 res["clean"] = res[RES_COL].map(clean)

@@ -22,7 +22,8 @@ data analysis
 data visualization
 tableau
 power bi
-excel
+ms excel
+microsoft excel
 docker
 kubernetes
 git
@@ -48,3 +49,204 @@ llm
 opencv
 matplotlib
 etl
+scala
+kotlin
+swift
+php
+ruby
+golang
+rust
+bash
+shell scripting
+powershell
+perl
+oracle
+sql server
+nosql
+redis
+elasticsearch
+cassandra
+dynamodb
+snowflake
+redshift
+bigquery
+databricks
+kafka
+hive
+big data
+pyspark
+jenkins
+terraform
+ansible
+ci cd
+devops
+gitlab
+bitbucket
+jira
+confluence
+agile
+scrum
+kanban
+sdlc
+version control
+microservices
+rest apis
+restful
+api
+apis
+graphql
+json
+xml
+spring boot
+spring
+hibernate
+angular
+vue
+next.js
+express.js
+asp.net
+.net
+jquery
+bootstrap
+tailwind
+android
+ios
+react native
+flutter
+selenium
+junit
+pytest
+unit testing
+automation testing
+manual testing
+quality assurance
+postman
+swagger
+oop
+data structures
+algorithms
+object oriented
+object oriented programming
+design patterns
+data warehouse
+data warehousing
+data modeling
+data mining
+data engineering
+data science
+data cleaning
+data governance
+data quality
+data pipelines
+data analytics
+feature engineering
+predictive modeling
+regression
+classification
+clustering
+neural networks
+cnn
+rnn
+lstm
+bert
+gpt
+generative ai
+artificial intelligence
+prompt engineering
+rag
+hugging face
+langchain
+mlops
+mlflow
+model deployment
+a/b testing
+time series
+scipy
+seaborn
+plotly
+streamlit
+looker
+qlik
+sas
+spss
+matlab
+jupyter
+google analytics
+sap
+salesforce
+servicenow
+sharepoint
+erp
+crm
+saas
+cybersecurity
+network security
+penetration testing
+active directory
+vmware
+virtualization
+windows server
+ubuntu
+unix
+nginx
+apache
+web scraping
+beautifulsoup
+etl pipelines
+cloud computing
+google cloud
+aws lambda
+amazon s3
+ec2
+serverless
+business intelligence
+continuous integration
+continuous delivery
+web services
+orchestration
+debugging
+ux
+chatbots
+adobe
+ajax
+sass
+webpack
+npm
+maven
+gradle
+nltk
+spacy
+xgboost
+lightgbm
+statsmodels
+power query
+dax
+ssis
+ssrs
+ssas
+talend
+informatica
+dbt
+hdfs
+mapreduce
+flink
+splunk
+grafana
+prometheus
+datadog
+kibana
+openshift
+helm
+cloudformation
+azure devops
+azure data factory
+synapse
+aws glue
+emr
+sagemaker
+vertex ai
+openai
+llms
+fine tuning
+reinforcement learning
+recommendation systems
